@@ -12,7 +12,7 @@ goreleaser = "2.20.7"
 # goreleaser shells out to these in the release workflow: `signs.cmd: cosign`
 # and the `sboms` block (syft).
 cosign = "3.1.7"
-syft = "1.57.2"
+syft = "1.58.0"
 # The `release` task: the next version from the Conventional Commits history.
 svu = "3.4.4"
 # The `check` task: the repo's conventions golangci-lint does not cover.
